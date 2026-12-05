@@ -1,0 +1,6 @@
+p=0.05  OPT/LP=1.003  round/OPT=1.013  match/OPT=1.753
+p=0.1   OPT/LP=1.090  round/OPT=1.687  match/OPT=1.554
+p=0.2   OPT/LP=1.333  round/OPT=1.502  match/OPT=1.381
+p=0.3   OPT/LP=1.480  round/OPT=1.352  match/OPT=1.281
+p=0.5   OPT/LP=1.655  round/OPT=1.209  match/OPT=1.160
+p=0.7   OPT/LP=1.752  round/OPT=1.141  match/OPT=1.130

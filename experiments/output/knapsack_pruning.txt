@@ -1,0 +1,7 @@
+n=10  uncorrelated=       31  strongly correlated=       66  2^n=1.02e+03
+n=15  uncorrelated=       42  strongly correlated=      195  2^n=3.28e+04
+n=20  uncorrelated=       46  strongly correlated=      300  2^n=1.05e+06
+n=25  uncorrelated=       68  strongly correlated=      520  2^n=3.36e+07
+n=30  uncorrelated=       63  strongly correlated=      363  2^n=1.07e+09
+n=35  uncorrelated=       94  strongly correlated=     1564  2^n=3.44e+10
+n=40  uncorrelated=       99  strongly correlated=     8392  2^n=1.10e+12

@@ -1,0 +1,8 @@
+Mean optimality gap (%) over 15 instances per size
+n         nearest neighbour              NN + 2-opt   iterated local search   Held-Karp time
+6                      7.51                    0.00                    0.00         0.0 ms
+8                     10.39                    0.62                    0.00         0.3 ms
+10                    11.57                    0.61                    0.00         1.7 ms
+12                     9.37                    0.64                    0.00        10.3 ms
+14                    16.13                    2.43                    0.00        55.7 ms
+16                    13.98                    1.04                    0.00       323.1 ms

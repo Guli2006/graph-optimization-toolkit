@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphopt"
+version = "0.1.0"
+description = "Graph algorithms and combinatorial optimization in plain, readable Python"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Guli Jumaniyazova" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "networkx>=3", "matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["graphopt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
